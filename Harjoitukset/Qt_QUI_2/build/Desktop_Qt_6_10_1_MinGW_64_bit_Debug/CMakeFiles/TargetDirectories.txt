@@ -1,0 +1,9 @@
+C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/CMakeFiles/Qt_GUI_2.dir
+C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/CMakeFiles/list_install_components.dir
+C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/CMakeFiles/install.dir
+C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/CMakeFiles/install/local.dir
+C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/CMakeFiles/install/strip.dir
+C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/CMakeFiles/Qt_GUI_2_autogen_timestamp_deps.dir
+C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/CMakeFiles/Qt_GUI_2_autogen.dir

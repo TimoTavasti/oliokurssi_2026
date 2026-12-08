@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-c03cdfb90053e721a0fe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "QtGUI_HTTP",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "QtGUI_HTTP::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QtGUI_HTTP-Debug-1bbd6076542363e990f8.json",
+					"name" : "QtGUI_HTTP",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "QtGUI_HTTP_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QtGUI_HTTP_autogen-Debug-358edc2378e1ef18cdb0.json",
+					"name" : "QtGUI_HTTP_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "QtGUI_HTTP_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QtGUI_HTTP_autogen_timestamp_deps-Debug-3355310c32af1031f13f.json",
+					"name" : "QtGUI_HTTP_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/QtGUI_HTTP/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug",
+		"source" : "C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/QtGUI_HTTP"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

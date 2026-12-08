@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-a0809074a892c7325a89.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Qt_QUI_2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Qt_QUI_2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Qt_QUI_2-Debug-9ef512743594c5dad025.json",
+					"name" : "Qt_QUI_2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Qt_QUI_2_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Qt_QUI_2_autogen-Debug-4296dd3f7439c6717f13.json",
+					"name" : "Qt_QUI_2_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Qt_QUI_2_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Qt_QUI_2_autogen_timestamp_deps-Debug-622f218e3f3480cf3d67.json",
+					"name" : "Qt_QUI_2_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug",
+		"source" : "C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

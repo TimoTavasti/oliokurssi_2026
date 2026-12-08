@@ -1,0 +1,20 @@
+# ninja log v6
+580	2443	8184548545548432	CMakeFiles/Qt_QUI_2.dir/Qt_QUI_2_autogen/mocs_compilation.cpp.obj	95e7166343da6f7c
+12	170	8184641927907205	C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/Qt_QUI_2_autogen/mocs_compilation.cpp	a88fd7b5944d7aad
+12	170	8184641927907205	Qt_QUI_2_autogen/timestamp	a88fd7b5944d7aad
+2061	2247	8184641948396071	Qt_QUI_2.exe	c07462c4278b92cf
+617	2549	8184544878950695	CMakeFiles/Qt_QUI_2.dir/main.cpp.obj	4e1dc7db926eb12a
+12	170	8184641927907205	Qt_QUI_2_autogen/mocs_compilation.cpp	a88fd7b5944d7aad
+12	170	8184641927907205	C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/Qt_QUI_2_autogen/timestamp	a88fd7b5944d7aad
+170	2061	8184641929497921	CMakeFiles/Qt_QUI_2.dir/mainwindow.cpp.obj	bf253e324f38d894
+174	2033	8184641929527921	CMakeFiles/Qt_QUI_2.dir/form2.cpp.obj	34944aa2d73d746b
+17	828	8184646222214618	build.ninja	73b5b978aa73f606
+26	945	8184646231903304	Qt_GUI_2_autogen/timestamp	c8ef02194a8d08f5
+26	945	8184646231903304	Qt_GUI_2_autogen/mocs_compilation.cpp	c8ef02194a8d08f5
+26	945	8184646231903304	C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/Qt_GUI_2_autogen/timestamp	c8ef02194a8d08f5
+26	945	8184646231903304	C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/Qt_QUI_2/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/Qt_GUI_2_autogen/mocs_compilation.cpp	c8ef02194a8d08f5
+947	4588	8184646232928511	CMakeFiles/Qt_GUI_2.dir/Qt_GUI_2_autogen/mocs_compilation.cpp.obj	903332d94af249a6
+953	4737	8184646232988511	CMakeFiles/Qt_GUI_2.dir/main.cpp.obj	61caf3dbff816cf9
+964	4942	8184646233108499	CMakeFiles/Qt_GUI_2.dir/form2.cpp.obj	c5353e0ae117aa22
+959	5045	8184646233048505	CMakeFiles/Qt_GUI_2.dir/mainwindow.cpp.obj	d0d7ef21ef7e8dc1
+5046	5396	8184646273912780	Qt_GUI_2.exe	7cbe07cd8cdd1d3a
