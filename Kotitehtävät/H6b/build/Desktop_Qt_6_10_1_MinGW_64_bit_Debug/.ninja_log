@@ -1,0 +1,9 @@
+# ninja log v6
+4	566	8187290414421789	H6b_autogen/timestamp	e5c82715ef3838f9
+4	566	8187290414421789	H6b_autogen/mocs_compilation.cpp	e5c82715ef3838f9
+4	566	8187290414421789	C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/H6b/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/H6b_autogen/timestamp	e5c82715ef3838f9
+4	566	8187290414421789	C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/H6b/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug/H6b_autogen/mocs_compilation.cpp	e5c82715ef3838f9
+574	2242	8187290415171732	CMakeFiles/H6b.dir/main.cpp.obj	89244ba522936be7
+570	2269	8187290415130654	CMakeFiles/H6b.dir/H6b_autogen/mocs_compilation.cpp.obj	af44cbe0581aecc3
+578	2284	8187290415212461	CMakeFiles/H6b.dir/exampleclass.cpp.obj	ed53173ec9f2d097
+2284	2406	8187290432272533	H6b.exe	2f095ca1f9101453
