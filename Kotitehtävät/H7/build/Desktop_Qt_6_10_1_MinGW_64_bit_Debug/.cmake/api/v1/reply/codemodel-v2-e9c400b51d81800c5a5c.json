@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-7281e8cb850006e16e47.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "H7",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "H7::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-H7-Debug-1f8276ec591e35125cbf.json",
+					"name" : "H7",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "H7_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-H7_autogen-Debug-f27c2e3ea684916ed87f.json",
+					"name" : "H7_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "H7_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-H7_autogen_timestamp_deps-Debug-e2d1e623296ee7d23508.json",
+					"name" : "H7_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/H7/build/Desktop_Qt_6_10_1_MinGW_64_bit_Debug",
+		"source" : "C:/Users/timot/Desktop/OAMK/Homeworks/Olio-ohjelmointi/H7"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
